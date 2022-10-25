@@ -32,13 +32,56 @@
       * I can log out of my account and be redirected to the home page.
 
 
-## Purchases
+## Shopping Cart and Purchases
 
-### Making Purchases
+### Adding to the cart
 
-* As a logged in user, I want to purchase items that are already created.
+* As a logged in user, I want to purchase items.
    * When I'm on an individual item page:
       * I can add that item to the shopping cart.
       * Redirect to the shopping cart to see the items added there.
+
+### Viewing Purchases
+
+*  As a logged in user that has completed a purchase, I want to see the items that I've bought.
+   * When I'm on my account page:
+      * I can see the orders that I've made by the order number.
+         * In each order, I can see the items that were purchased on that order.
+
+### Updating the Cart
+
+* As a logged in user that has items in the cart, I want to be able to update those items.
    * When I'm on the shopping cart page:
-      * I can increase the item quantity, remove items 
+      * I can increase the quantity of an item before purchase.
+
+### Deleting the Cart
+
+* As a logged in user that has items in the cart, I want to be able to delete those items.
+   * When I'm on the shopping cart page:
+      * I can remove an item before purchase.
+
+## Reviews
+
+### Creating a Review
+
+*  As a logged in user that has completed a purchase, I want to be able to leave a review.
+   * When I'm in my completed order page:
+      * I can click a link to leave a review. That will take me to a page where I can write my name, review, and add an optional picture.
+
+### Seeing Reviews
+
+* As a user, I want to be able to see reviews of items.
+   * On an individual item:
+      * I can see all the reviews on an item, one at a time, on a carrousel. 
+
+### Updating a Review
+
+*  As a logged in user that has completed a purchase and review, I want to be able to edit my review.
+   * When I'm in my completed order page:
+      * I can click a link to edit my review. That will take me to a page where I can edit my name, review, and picture.
+
+### Deleting a Review
+
+*  As a logged in user that has completed a purchase and review, I want to be able to delete my review.
+   * When I'm in my completed order page:
+      * I can click a link to edit my review. That will take me to a page where I can delete my review.
