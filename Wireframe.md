@@ -30,6 +30,8 @@
 
 <img width="1379" alt="item page" src="https://user-images.githubusercontent.com/102490631/197803970-d9d7fdb5-04c0-4156-aeda-dd5c42e8a4ef.png">
 
+### Secondary item page design
+
 <img width="1379" alt="item page- secondary design" src="https://user-images.githubusercontent.com/102490631/197804000-8bb7e0f6-9b6f-43d6-b95b-61b932f0c556.png">
 
 <img width="907" alt="Item page-details" src="https://user-images.githubusercontent.com/102490631/197804761-d7e47b43-8962-4500-9314-162fdbde7171.png">
