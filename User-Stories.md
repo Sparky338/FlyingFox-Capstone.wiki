@@ -32,7 +32,7 @@
       * I can log out of my account and be redirected to the home page.
 
 
-## Shopping Cart and Purchases
+## Shopping Cart
 
 ### Adding to the cart
 
@@ -41,12 +41,12 @@
       * I can add that item to the shopping cart.
       * Redirect to the shopping cart to see the items added there.
 
-### Viewing Purchases
+### Viewing the cart
 
-*  As a logged in user that has completed a purchase, I want to see the items that I've bought.
-   * When I'm on my account page:
-      * I can see the orders that I've made by the order number.
-         * In each order, I can see the items that were purchased on that order.
+*  As a logged in user, I want to see the items that are in my cart and be notified if there are no items.
+   * When I'm on my cart page:
+      * I can see the items that are in my cart.
+         * On each item, I can see the quantities of that item to be purchased.
 
 ### Updating the Cart
 
@@ -60,6 +60,35 @@
    * When I'm on the shopping cart page:
       * I can remove an item before purchase.
 
+## Purchases
+
+### Adding to Purchases
+
+* As a logged in user, I want to complete a purchase from my cart.
+   * When I'm in my cart:
+      * I can checkout my cart and add it to my purchases.
+      * Redirect to the checkout confirmation page.
+
+### Viewing my Orders
+
+*  As a logged in user, I want to see the items that I've purchased and be notified if I haven't made any purchases.
+   * When I'm on my orders page:
+      * I can see the orders that I've completed.
+         * On each order, I can see the quantities of each item and where the order will be shipped to.
+
+### Updating an Order
+
+* As a logged in user that has completed an order, I want to be able to update an order.
+   * When I'm on my orders page:
+      * I can change the address of where an order is shipped to.
+
+### Deleting an Order
+
+* As a logged in user that has completed an order, I want to be able to delete/cancel an order.
+   * When I'm on my orders page:
+      * I can cancel/delete an order.
+
+
 ## Reviews
 
 ### Creating a Review
@@ -68,7 +97,7 @@
    * When I'm in my completed order page:
       * I can click a link to leave a review. That will take me to a page where I can write my name, review, and add an optional picture.
 
-### Seeing Reviews
+### Viewing Reviews
 
 * As a user, I want to be able to see reviews of items.
    * On an individual item:
